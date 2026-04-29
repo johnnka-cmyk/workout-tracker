@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Treenipäiväkirja</title>
+  <link rel="stylesheet" href="../src/style.css">
+</head>
+<body>
+
+  <h1>Treenipäiväkirja</h1>
+
+  <div class="container">
+    <h2>Lisää treeni</h2>
+    
+    <input type="date" id="date">
+    <input type="text" id="exercise" placeholder="Liike">
+    <input type="number" id="sets" placeholder="Sarjat">
+    <input type="number" id="reps" placeholder="Toistot">
+    <input type="number" id="weight" placeholder="Paino (kg)">
+    
+    <button onclick="addWorkout()">Lisää treeni</button>
+
+    <h2>Treenit</h2>
+    <div id="workout-list"></div>
+  </div>
+
+  <script src="../src/main.js"></script>
+</body>
+</html>
